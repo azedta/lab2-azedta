@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic Calculator v2</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+  <h1>Basic Calculator Project v2</h1>
+
+  <div id="calculator-component">
+
+    <!-- This is the error validation section -->
+    <div id ="error-message" th:switch="${error}">
+      <p th:case="'firstNumberError'">
+        Wrong value provided for the first number - must be a number
+      </p>
+      <p th:case="'secondNumberError'">
+        Wrong value provided for the second number - must be a number
+      </p>
+      <p th:case="'BothFormatError'">
+        Wrong value provided for the first number and second number - must be a number
+      </p>
+    </div>
+    <!-- This is the calculator business logic section -->
+    <form th:action="@{/convert}" method="get">
+      <table>
+        <tr>
+          <td>
+            <label for="firstNumber">First Number :</label>
+            <input name="firstNumber" id="firstNumber" th:name="firstNumber" th:value="${firstNumber}">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="secondNumber">Second Number :</label>
+            <input name="secondNumber" id="secondNumber"  th:name="secondNumber" th:value="${secondNumber}">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="result">Result :</label>
+            <input name="result" id="result"   th:name="result" th:value="${result}" readonly>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <button type="submit" id="add" th:name="operation" th:value="add">+</button>
+            <button type="submit" id="subtract" th:name="operation" th:value="subtract">-</button>
+            <button type="submit" id="multiply" th:name="operation" th:value="multiply">*</button>
+            <button type="submit" id="divide" th:name="operation" th:value="divide">/</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+
+  </div>
+</body>
+</html>
