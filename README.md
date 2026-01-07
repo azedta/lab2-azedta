@@ -1,71 +1,48 @@
-# 🧮 Basic Calculator V2
-### Spring Boot Web Application (Kotlin)
+# 🧮 Spring MVC Calculator
 
-A simple **web-based calculator application** built using **Spring Boot with Kotlin**, demonstrating backend fundamentals such as **MVC architecture**, **HTTP request handling**, and **server-rendered views**.
+A server-rendered **Spring Boot MVC** calculator application that performs basic arithmetic operations using form-based input and backend processing.
 
-This project focuses on understanding how a backend application serves HTML pages, processes user input, and returns dynamic responses.
-
----
-
-## 🎯 Project Overview
-
-The application provides a basic calculator interface where users can perform arithmetic operations through a web UI.  
-User input is sent to the backend, processed by a Spring Boot controller, and the result is rendered back to the page.
-
-The goal of this project is not UI complexity, but **clarity of backend flow** and **clean server-side logic**.
+This project highlights **controller logic**, **request parameter handling**, and **server-side rendering** with a clean MVC architecture.
 
 ---
 
 ## ✨ Features
 
-- ✅ Web-based calculator interface
-- ✅ Arithmetic operations handled on the server
-- ✅ Spring MVC pattern (Controller + View)
-- ✅ Kotlin-based Spring Boot application
-- ✅ Server-rendered HTML responses
-- ✅ Clean separation of concerns
+- ➕ ➖ ✖️ ➗ Arithmetic operations
+- 🧠 Backend-driven calculations
+- 🧾 Server-side validation and error handling
+- 🧪 Controller-level testing support
+- 🎨 Simple UI rendered with Thymeleaf
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-- **Kotlin**
 - **Spring Boot**
 - **Spring MVC**
-- **HTML & CSS**
-- **Gradle / Maven**
+- **Kotlin**
+- **Thymeleaf**
+- **Gradle**
 
 ---
 
-## 🚀 Run Locally
-
-### Prerequisites
-- Java 17+
-- Gradle or Maven
-
-### Run the application
+## 🚀 Getting Started
 
 ```bash
 ./gradlew bootRun
 ```
 
-Or run directly from your IDE by executing:
-
-```
-BasicCalculatorV2Application.kt
-```
-
-Then open:
-```
-http://localhost:8080
-```
+Then open: `http://localhost:8080`
 
 ---
 
 ## 🧠 What This Project Demonstrates
 
-- Backend development with **Spring Boot**
-- Writing controllers in **Kotlin**
-- Handling HTTP requests and responses
-- Server-side rendering with HTML templates
-- Understanding of MVC architecture
+- MVC design pattern in Spring Boot
+- Form submission & query parameter handling
+- Server-side UI rendering
+- Clean controller logic separation
+
+---
+
+📌 *A backend-focused project showcasing real-world Spring MVC patterns.*
